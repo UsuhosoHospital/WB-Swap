@@ -1,3 +1,5 @@
+![WB Swap v0.6.3 실행 화면 — 개인 경로 가림](wb-swap-v0.6.3-redacted.png)
+
 # WB Swap
 
 Shadowverse: Worlds Beyond의 리더스킨 MOD를 관리하는 Windows 포터블 도구입니다. 해시 이름의 게임 교체 번들을 내부 리소스 이름으로 현재 패치에 연결하며, **Special K용 DDS 텍스처**도 함께 관리합니다.

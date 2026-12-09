@@ -1,24 +1,54 @@
-![WB Swap v0.6.3 실행 화면 — 개인 경로 가림](wb-swap-v0.6.3-redacted.png)
+![WB Swap v0.6.4 실행 화면](wb-swap-v0.6.4.png)
 
 # WB Swap
 
-Shadowverse: Worlds Beyond의 리더스킨 MOD를 관리하는 Windows 포터블 도구입니다. 해시 이름의 게임 교체 번들을 내부 리소스 이름으로 현재 패치에 연결하며, **Special K용 DDS 텍스처**도 함께 관리합니다.
+**Steam·Epic Games 설치본을 모두 지원**하는 Shadowverse: Worlds Beyond 리더스킨 MOD 관리용 Windows 포터블 도구입니다. 해시 이름의 게임 교체 번들을 내부 리소스 이름으로 현재 패치에 연결하며, **Special K용 DDS 텍스처**도 함께 관리합니다.
 
-**현재 버전: v0.6.3 시험판 · Windows 10/11 64비트**
+**현재 버전: v0.6.4 시험판 · Windows 10/11 64비트**
 
 ## 다운로드
 
-[**WB_Swap_v0.6.3.zip 다운로드**](https://github.com/SomethingNora/WB-Swap/releases/download/v0.6.3/WB_Swap_v0.6.3.zip) · [릴리스 및 변경 내역](https://github.com/SomethingNora/WB-Swap/releases/tag/v0.6.3)
+[**WB_Swap_v0.6.4.zip 다운로드**](https://github.com/UsuhosoHospital/WB-Swap/releases/download/v0.6.4/WB_Swap_v0.6.4.zip) · [릴리스 및 변경 내역](https://github.com/UsuhosoHospital/WB-Swap/releases/tag/v0.6.4)
 
-ZIP을 압축 해제하고 `WB_Swap_v0.6.3.exe`를 실행하세요. `_internal`을 포함한 폴더 전체가 필요합니다. Python과 주아체는 별도로 설치하지 않아도 됩니다. 게임, MOD 원본, Special K 자체는 포함하지 않습니다.
+ZIP을 압축 해제하고 `WB_Swap_v0.6.4.exe`를 실행하세요. `_internal`을 포함한 폴더 전체가 필요합니다. Python과 주아체는 별도로 설치하지 않아도 됩니다. 게임, MOD 원본, Special K 자체는 포함하지 않습니다.
 
 ## 처음 설정하기
 
-1. **SteamLibrary폴더 → 디렉토리 설정 필요**에서 게임이 설치된 라이브러리를 선택합니다. `steamapps`를 포함하는 상위 폴더를 선택하면 게임의 `dat` 경로를 자동으로 찾습니다.
+1. **스팀/에픽 설치 폴더 → 디렉토리 설정 필요**에서 Steam 또는 Epic의 설치 폴더를 선택합니다. 상위 설치 폴더부터 게임 내부 폴더까지 인식해 `dat`를 자동으로 찾습니다. 아래 폴더 지정 예시를 참고하세요.
 2. **모드 번들 폴더**에서 압축을 푼 MOD 폴더를 선택합니다. 하위 폴더도 검색합니다. ZIP과 PNG 단독 파일은 직접 적용하지 않습니다.
 3. Special K용 MOD가 있다면 오른쪽 **Specil K 폴더 지정**에서 **폴더 자동 검색** 또는 **폴더 변경**으로 게임 프로필을 연결합니다. 자세한 설정은 아래 Special K 안내를 참고하세요.
 4. 캐릭터를 선택해 **리더 스킨 상세정보**와 **미리보기**를 확인합니다. 시작 시 연결 검사는 읽기만 하며 게임 파일을 변경하지 않습니다.
 5. **게임을 완전히 종료한 뒤** 적용 버튼을 누릅니다.
+
+## 스팀/에픽 설치 폴더 지정 방법
+
+왼쪽 **스팀/에픽 설치 폴더**의 버튼을 누른 뒤 다음 중 편한 위치를 선택하세요. `dat`까지 직접 찾아 들어갈 필요가 없습니다.
+
+| 설치 방식 | 선택할 수 있는 위치 |
+|---|---|
+| Steam | Steam 클라이언트 설치 폴더, SteamLibrary, steamapps, common, ShadowverseWB 게임 폴더 |
+| Epic Games | Epic Games 최상위 설치 폴더, Launcher, Library, ShadowverseWorldsBey… 게임 폴더 |
+| 공통 | 게임 내부의 ShadowverseWB_Data, Persistent, dat 및 그 아래 폴더 |
+
+예시 구조입니다. 드라이브와 상위 폴더 이름은 환경마다 달라도 됩니다.
+
+```text
+SteamLibrary/
+└─ steamapps/common/ShadowverseWB/
+   └─ ShadowverseWB_Data/Persistent/dat/
+
+Epic Games/
+├─ Launcher/
+└─ Library/ShadowverseWorldsBey…/
+   └─ ShadowverseWB_Data/Persistent/dat/
+```
+
+- Steam 클라이언트 폴더를 선택하면 등록된 **다른 드라이브의 라이브러리**도 확인합니다.
+- Epic의 `Launcher`를 선택하면 같은 상위 폴더의 `Library`도 확인합니다. 설치 위치가 다르면 게임 폴더를 직접 선택하세요.
+- 여러 설치본이 발견되면 목록에서 사용할 설치본을 선택합니다. 선택한 결과는 다음 실행에도 유지합니다.
+- **미설정 상태**에서는 버튼 아래에 선택 안내를 표시합니다. **설정 후에는 같은 자리에 선택한 경로만** 표시합니다.
+- 범위가 너무 넓거나 탐색할 수 없는 위치에서는 게임 폴더 또는 `dat`를 직접 선택하세요. 드라이브 전체를 무제한으로 검색하지 않습니다.
+- 폴더 연결 검사만으로 게임 파일을 변경하지 않습니다. 실제 교체는 적용 버튼을 눌러야 진행합니다.
 
 ## 선택과 적용
 
@@ -83,7 +113,7 @@ Special K는 텍스처 식별값을 사용하고, 번들 교체는 게임의 파
 
 ## 백업과 복원
 
-기본 백업 위치는 포터블 내부 **`data/backups`**입니다. **백업 폴더 열기** 옆 **[...]**으로 일반 백업 위치를 바꿀 수 있습니다.
+기본 백업 위치는 포터블 내부 `data/backups`입니다. **백업 폴더 열기** 옆 `[...]`으로 일반 백업 위치를 바꿀 수 있습니다.
 
 - **번들**: **적용 전 파일 복원**에서 해당 작업의 `session.json`을 선택합니다. 캐릭터별 `leader-번호.json`도 같은 작업 폴더에 저장됩니다.
 - **DDS 덮어쓰기**: 이전 파일은 백업 폴더의 `specialk-*` 작업 폴더에 보관됩니다. 일반 번들의 `session.json` 복원 기능과는 다릅니다. 이전 DDS로 되돌리려면 해당 파일을 Special K 경로에 복사해야 합니다.
@@ -96,8 +126,8 @@ Special K는 텍스처 식별값을 사용하고, 번들 교체는 게임의 파
 ## 설정과 업데이트
 
 ```text
-WB_Swap_v0.6.3/
-├─ WB_Swap_v0.6.3.exe
+WB_Swap_v0.6.4/
+├─ WB_Swap_v0.6.4.exe
 ├─ _internal/                  실행에 필요한 구성요소
 ├─ settings/preferences.json   디렉토리, 버전, 토글, 비활성 상태, 창 위치 등
 └─ data/
@@ -110,11 +140,12 @@ WB_Swap_v0.6.3/
 
 ## 검증 범위와 문제 제보
 
-- 단위 테스트 **36개**, 초기 상태·설정 저장/복원·필터·화면 분할·목록 휠·위젯 재사용 검사를 통과했습니다.
+- 단위 테스트 **41개**, 초기 상태·설정 저장/복원·필터·화면 분할·목록 휠·위젯 재사용 검사를 통과했습니다.
+- 실제 Steam **9개 경로**, Epic **8개 경로**에서 같은 게임 `dat` 인식을 확인했습니다. 양쪽 설치본의 루미오르 UI·대전 시작 이미지와 Spine 번들도 해독했습니다. 게임 파일은 변경하지 않았습니다.
 - 한글과 공백이 있는 다른 경로에서 포터블 실행 및 번들 10개·텍스처 22개의 미리보기를 확인했습니다.
 - 세피 DDS 5개 복사·삭제와 드라이첸 DDS 5개 백업·삭제·복원을 **격리 폴더에서** 검사했습니다. 원본과 무관한 파일 보존도 확인했습니다.
 - 별도 PC·깨끗한 가상 머신에서의 실행과 게임 내 애니메이션은 아직 확인하지 않았습니다. 코드 서명은 적용되지 않았습니다.
 
-문제는 [Issues](https://github.com/SomethingNora/WB-Swap/issues)에 앱 버전, Windows 버전, 재현 순서와 오류 문구를 남겨주세요. 게임 파일이나 개인 경로가 담긴 설정을 그대로 첨부하지 마세요.
+문제는 [Issues](https://github.com/UsuhosoHospital/WB-Swap/issues)에 앱 버전, Windows 버전, 재현 순서와 오류 문구를 남겨주세요. 게임 파일이나 개인 경로가 담긴 설정을 그대로 첨부하지 마세요.
 
 이 저장소는 실행 파일 배포 및 안내용입니다. 소스 코드와 MOD 원본은 포함하지 않습니다. 제3자 구성요소의 라이선스는 ZIP의 `THIRD_PARTY_NOTICES.txt`와 `licenses` 폴더를 참고하세요.

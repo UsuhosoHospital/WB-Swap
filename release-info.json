@@ -1,0 +1,51 @@
+{
+  "product": "WB Swap",
+  "version": "0.8.35",
+  "target": "Windows 10/11 x64",
+  "format": "PyInstaller onedir",
+  "python": "3.12.10",
+  "pyinstaller": "6.22.3",
+  "portable": {
+    "name": "WB_Swap_v0.8.35.zip",
+    "bytes": 131277256,
+    "sha256": "594d780693148f7e770759e13ce9af9a2b0eb49fae24b7d0d7e91a6d54c2bbb3",
+    "files": 1769,
+    "exe_sha256": "164da7ce74d36cc986682bbc5f7c5374bdeb4ef5ce85b2de6dc6efdf0a89bffa"
+  },
+  "source": {
+    "tag": "v0.8.35",
+    "folder": "source",
+    "name": "WB_Swap_v0.8.35_source.zip",
+    "sha256": "bd367ed045cc16293eeb59963b54a03fc93ff1802379270361ae8019e5049371",
+    "files": 194,
+    "manifest": "SOURCE-MANIFEST.json",
+    "scope": "Windows application, native editor, build scripts, tests and dependency pins. Local fixtures and the unused web prototype are excluded."
+  },
+  "validation": {
+    "zip_integrity": true,
+    "fresh_windows_venv_rebuild": true,
+    "rebuilt_startup_check": true,
+    "other_pc_runtime_test": false,
+    "unit_tests": 332,
+    "public_venv_tests_run": 331,
+    "public_venv_skipped": 1,
+    "dependencies_pinned": 32,
+    "build_guide": "README.md",
+    "packaged_previews": 10,
+    "install_paths": {
+      "Steam": 9,
+      "Epic": 8
+    },
+    "direct_card_roundtrip_on_copies": true,
+    "game_files_modified": false,
+    "native_studio": {
+      "opengl": true,
+      "playback": true,
+      "fit": true,
+      "saved": true,
+      "reloaded": true,
+      "original_unchanged": true
+    },
+    "special_k_isolated_test": true
+  }
+}

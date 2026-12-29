@@ -1,0 +1,8 @@
+# A checkout must match the SHA-256 values in the source manifest on Windows.
+source/** -text
+*.png binary
+*.ico binary
+*.ttf binary
+README.md text eol=lf
+SHA256SUMS.txt text eol=lf
+release-info.json text eol=lf

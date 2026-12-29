@@ -1,0 +1,586 @@
+[
+  {
+    "id": "1001",
+    "name": "러브사인",
+    "classId": 1,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · 기본 리더",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1101",
+    "name": "아리사",
+    "classId": 1,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · Shadowverse 상점 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1201",
+    "name": "티타니아",
+    "classId": 1,
+    "releaseOrder": 10,
+    "releaseLabel": "제2탄 진화하는 무한",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1401",
+    "name": "이위야",
+    "classId": 1,
+    "releaseOrder": 30,
+    "releaseLabel": "제4탄 창공의 육룡 · 육룡 콜라보",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1411",
+    "name": "쿠피탄",
+    "classId": 1,
+    "releaseOrder": 33,
+    "releaseLabel": "배틀패스 시즌 6",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1601",
+    "name": "프리렌",
+    "classId": 1,
+    "releaseOrder": 40,
+    "releaseLabel": "장송의 프리렌 콜라보 · 2025-12-29",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1311",
+    "name": "더스트데이즈",
+    "classId": 1,
+    "releaseOrder": 62,
+    "releaseLabel": "배틀패스 시즌 12",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1211",
+    "name": "마가치요",
+    "classId": 1,
+    "releaseOrder": 80,
+    "releaseLabel": "제9탄 아즈볼트의 귀환자",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1002",
+    "name": "마리아 말리스",
+    "classId": 2,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · 기본 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1102",
+    "name": "에리카",
+    "classId": 2,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · Shadowverse 상점 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1202",
+    "name": "알베르",
+    "classId": 2,
+    "releaseOrder": 0,
+    "releaseLabel": "제1탄 전설의 개막",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1302",
+    "name": "실바리오스",
+    "classId": 2,
+    "releaseOrder": 10,
+    "releaseLabel": "배틀패스 시즌 2",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1212",
+    "name": "신세라이즈",
+    "classId": 2,
+    "releaseOrder": 20,
+    "releaseLabel": "제3탄 재앙의 계승자",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1402",
+    "name": "제타",
+    "classId": 2,
+    "releaseOrder": 30,
+    "releaseLabel": "배틀패스 시즌 5",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1222",
+    "name": "운케이",
+    "classId": 2,
+    "releaseOrder": 40,
+    "releaseLabel": "제5탄 화취유희",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1232",
+    "name": "기르다리아",
+    "classId": 2,
+    "releaseOrder": 60,
+    "releaseLabel": "제7탄 신살 아나테마",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1242",
+    "name": "바르바로스",
+    "classId": 2,
+    "releaseOrder": 80,
+    "releaseLabel": "제9탄 아즈볼트의 귀환자",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1502",
+    "name": "노 라이프",
+    "classId": 2,
+    "releaseOrder": 90,
+    "releaseLabel": "배틀패스 시즌 17",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1003",
+    "name": "유이하라 카오리",
+    "classId": 3,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · 기본 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1103",
+    "name": "이자벨",
+    "classId": 3,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · Shadowverse 상점 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1203",
+    "name": "도로시",
+    "classId": 3,
+    "releaseOrder": 0,
+    "releaseLabel": "제1탄 전설의 개막",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1313",
+    "name": "키스 로스트맨",
+    "classId": 3,
+    "releaseOrder": 20,
+    "releaseLabel": "배틀패스 시즌 3",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1403",
+    "name": "웜듀스",
+    "classId": 3,
+    "releaseOrder": 30,
+    "releaseLabel": "제4탄 창공의 육룡 · 육룡 콜라보",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1603",
+    "name": "페른",
+    "classId": 3,
+    "releaseOrder": 40,
+    "releaseLabel": "장송의 프리렌 콜라보 · 2025-12-29",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1213",
+    "name": "시임",
+    "classId": 3,
+    "releaseOrder": 50,
+    "releaseLabel": "제6탄 아포칼립스 팩트",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1323",
+    "name": "베하리야",
+    "classId": 3,
+    "releaseOrder": 52,
+    "releaseLabel": "배틀패스 시즌 10",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1223",
+    "name": "수영복 라라안셈",
+    "classId": 3,
+    "releaseOrder": 70,
+    "releaseLabel": "제8탄 운명을 잇는 이야기 · 여름 한정 포함",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1503",
+    "name": "세피",
+    "classId": 3,
+    "releaseOrder": 80,
+    "releaseLabel": "배틀패스 시즌 15",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1233",
+    "name": "노이언하우에르",
+    "classId": 3,
+    "releaseOrder": 90,
+    "releaseLabel": "제10탄 니겔헤리아 신살 사건",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1004",
+    "name": "가란",
+    "classId": 4,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · 기본 리더",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1104",
+    "name": "로웬",
+    "classId": 4,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · Shadowverse 상점 리더",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1204",
+    "name": "필레인",
+    "classId": 4,
+    "releaseOrder": 10,
+    "releaseLabel": "제2탄 진화하는 무한",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1214",
+    "name": "가르미유",
+    "classId": 4,
+    "releaseOrder": 20,
+    "releaseLabel": "제3탄 재앙의 계승자",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1314",
+    "name": "엘",
+    "classId": 4,
+    "releaseOrder": 22,
+    "releaseLabel": "배틀패스 시즌 4",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1404",
+    "name": "윌나스",
+    "classId": 4,
+    "releaseOrder": 30,
+    "releaseLabel": "제4탄 창공의 육룡 · 육룡 콜라보",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1604",
+    "name": "슈타르크",
+    "classId": 4,
+    "releaseOrder": 40,
+    "releaseLabel": "장송의 프리렌 콜라보 · 2025-12-29",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1324",
+    "name": "사가츠마츠",
+    "classId": 4,
+    "releaseOrder": 50,
+    "releaseLabel": "배틀패스 시즌 9",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1224",
+    "name": "루미오르",
+    "classId": 4,
+    "releaseOrder": 70,
+    "releaseLabel": "제8탄 운명을 잇는 이야기 · 여름 한정 포함",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1504",
+    "name": "번드나이트",
+    "classId": 4,
+    "releaseOrder": 82,
+    "releaseLabel": "배틀패스 시즌 16",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1005",
+    "name": "디아로지알레",
+    "classId": 5,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · 기본 리더",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1105",
+    "name": "루나",
+    "classId": 5,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · Shadowverse 상점 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1115",
+    "name": "유리아스",
+    "classId": 5,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · Shadowverse 상점 리더",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1205",
+    "name": "케르베로스",
+    "classId": 5,
+    "releaseOrder": 0,
+    "releaseLabel": "제1탄 전설의 개막",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1305",
+    "name": "니오",
+    "classId": 5,
+    "releaseOrder": 0,
+    "releaseLabel": "배틀패스 시즌 1",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1405",
+    "name": "페디엘",
+    "classId": 5,
+    "releaseOrder": 30,
+    "releaseLabel": "제4탄 창공의 육룡 · 육룡 콜라보",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1415",
+    "name": "벨리알",
+    "classId": 5,
+    "releaseOrder": 30,
+    "releaseLabel": "제4탄 창공의 육룡 콜라보 · 2025-10-29",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1325",
+    "name": "아이리",
+    "classId": 5,
+    "releaseOrder": 40,
+    "releaseLabel": "배틀패스 시즌 7 · 2025-12-29",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1605",
+    "name": "아우라",
+    "classId": 5,
+    "releaseOrder": 40,
+    "releaseLabel": "장송의 프리렌 콜라보 · 2025-12-29",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1215",
+    "name": "도희",
+    "classId": 5,
+    "releaseOrder": 60,
+    "releaseLabel": "제7탄 신살 아나테마",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1505",
+    "name": "세레스",
+    "classId": 5,
+    "releaseOrder": 72,
+    "releaseLabel": "배틀패스 시즌 14",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1006",
+    "name": "에스페란사",
+    "classId": 6,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · 기본 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1106",
+    "name": "이리스",
+    "classId": 6,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · Shadowverse 상점 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1206",
+    "name": "아이테르",
+    "classId": 6,
+    "releaseOrder": 10,
+    "releaseLabel": "제2탄 진화하는 무한",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1406",
+    "name": "갈레온",
+    "classId": 6,
+    "releaseOrder": 30,
+    "releaseLabel": "제4탄 창공의 육룡 · 육룡 콜라보",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1506",
+    "name": "소피나",
+    "classId": 6,
+    "releaseOrder": 43,
+    "releaseLabel": "배틀패스 시즌 8",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1216",
+    "name": "칸디마",
+    "classId": 6,
+    "releaseOrder": 50,
+    "releaseLabel": "제6탄 아포칼립스 팩트",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1226",
+    "name": "리튜엘",
+    "classId": 6,
+    "releaseOrder": 70,
+    "releaseLabel": "제8탄 운명을 잇는 이야기 · 여름 한정 포함",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1306",
+    "name": "밀라리아",
+    "classId": 6,
+    "releaseOrder": 70,
+    "releaseLabel": "배틀패스 시즌 13",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1236",
+    "name": "래피드햇",
+    "classId": 6,
+    "releaseOrder": 90,
+    "releaseLabel": "제10탄 니겔헤리아 신살 사건",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1516",
+    "name": "로데오 월타일",
+    "classId": 6,
+    "releaseOrder": 92,
+    "releaseLabel": "배틀패스 시즌 18",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1007",
+    "name": "드라이첸",
+    "classId": 7,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · 기본 리더",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1107",
+    "name": "유안",
+    "classId": 7,
+    "releaseOrder": 0,
+    "releaseLabel": "서비스 시작 · Shadowverse 상점 리더",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1207",
+    "name": "오르키스",
+    "classId": 7,
+    "releaseOrder": 0,
+    "releaseLabel": "제1탄 전설의 개막",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1407",
+    "name": "루 오",
+    "classId": 7,
+    "releaseOrder": 30,
+    "releaseLabel": "제4탄 창공의 육룡 · 육룡 콜라보",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1417",
+    "name": "벨제붑",
+    "classId": 7,
+    "releaseOrder": 30,
+    "releaseLabel": "제4탄 창공의 육룡 콜라보 · 2025-10-29",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1017",
+    "name": "에이스",
+    "classId": 7,
+    "releaseOrder": 40,
+    "releaseLabel": "에이스 크리스탈 세트 · 2025-12-29",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1217",
+    "name": "이마리",
+    "classId": 7,
+    "releaseOrder": 40,
+    "releaseLabel": "제5탄 화취유희",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1317",
+    "name": "스칼렛",
+    "classId": 7,
+    "releaseOrder": 60,
+    "releaseLabel": "배틀패스 시즌 11",
+    "hideWithMaleAnimal": true
+  },
+  {
+    "id": "1227",
+    "name": "수영복 에이스",
+    "classId": 7,
+    "releaseOrder": 70,
+    "releaseLabel": "제8탄 운명을 잇는 이야기 · 여름 한정 포함",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1221",
+    "name": "피아시",
+    "classId": 1,
+    "releaseOrder": 100,
+    "releaseLabel": "제11탄 반짝반짝 눈꽃 축제",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1225",
+    "name": "밤피",
+    "classId": 5,
+    "releaseOrder": 100,
+    "releaseLabel": "제11탄 반짝반짝 눈꽃 축제",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1234",
+    "name": "[크리스마스] 호짱",
+    "classId": 4,
+    "releaseOrder": 100,
+    "releaseLabel": "제11탄 반짝반짝 눈꽃 축제",
+    "hideWithMaleAnimal": false
+  },
+  {
+    "id": "1321",
+    "name": "아르비아",
+    "classId": 1,
+    "releaseOrder": 101,
+    "releaseLabel": "배틀패스 시즌 19",
+    "hideWithMaleAnimal": true
+  }
+]

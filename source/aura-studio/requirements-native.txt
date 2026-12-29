@@ -1,0 +1,7 @@
+# Additional dependencies for the WB Swap native editor, CPython 3.12 x64
+PySide6-Essentials==6.10.3
+moderngl==5.13.0
+glcontext==3.3.0
+quickjs-ng==0.18.0.2
+numpy==2.5.3
+opencv-python-headless==5.0.0.93

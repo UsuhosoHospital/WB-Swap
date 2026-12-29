@@ -1,0 +1,20 @@
+# Local installs, generated builds, user materials
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/node_modules/
+**/build/
+**/dist/
+**/backups/
+**/settings/
+**/.wb-swap/
+**/staging/
+**/state/
+**/tmp/
+**/data/
+**/app/
+*.exe
+*.dds
+*.zip
+*.log
+.env*

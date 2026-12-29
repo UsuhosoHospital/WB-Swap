@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@esotericsoftware/spine-core": "4.2.121"
+  },
+  "name": "wb-swap-native",
+  "private": true
+}

@@ -1,0 +1,48 @@
+{
+  "product": "WB Swap",
+  "version": "0.7.2",
+  "target": "Windows 10/11 x64",
+  "format": "PyInstaller onedir",
+  "python": "3.12.10",
+  "pyinstaller": "6.22.3",
+  "portable": {
+    "name": "WB_Swap_v0.7.2.zip",
+    "bytes": 36662447,
+    "sha256": "a4e483b2292e71562371c426c173a0e3e2c2bf52d94c8882130c18e3586ea795",
+    "files": 1532,
+    "exe_sha256": "9d8050b3d50009f4df6d9ca9730b445b932749c3c4ade0a5e4ba5110effe9836"
+  },
+  "source": {
+    "tag": "source-v0.7.2",
+    "folder": "source",
+    "name": "WB_Swap_v0.7.2_source.zip",
+    "sha256": "ec477e4d133a0ea05d423c8179953d59a3f6ea66591e75916cb7e4881993dbf9",
+    "files": 113,
+    "manifest": "SOURCE-MANIFEST.json",
+    "recovered_from": "Archived source and saved changes, Python code objects compared with public binary. Original comments and whitespace not independently verifiable."
+  },
+  "validation": {
+    "zip_integrity": true,
+    "fresh_windows_venv_rebuild": true,
+    "rebuilt_startup_check": true,
+    "other_pc_runtime_test": false,
+    "compiled_modules_matched": [
+      "app",
+      "base_solver",
+      "bundle_support",
+      "card_dds",
+      "card_mode",
+      "card_view",
+      "compatibility_check",
+      "core",
+      "leader_ui",
+      "legacy_bundle",
+      "specialk_mods",
+      "updates",
+      "wb_workflow"
+    ],
+    "unit_tests": 73,
+    "dependencies_pinned": 26,
+    "build_guide": "BUILD-KO.md"
+  }
+}

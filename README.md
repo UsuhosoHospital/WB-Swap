@@ -95,3 +95,5 @@
 
 
 [파일 검증용 SHA-256](SHA256SUMS.txt) · 라이선스는 ZIP 안의 THIRD_PARTY_NOTICES.txt와 licenses에서 확인하세요.
+
+[0.7.2 소스 복구와 빌드 안내](source/BUILD-KO.md) · [배포판 검증 기록](release-info.json)
